@@ -1,0 +1,25 @@
+{
+    "name": "William Cunningham",
+    "age": 7,
+    "address": {
+        "street": "Bradley Mill",
+        "city": "Burnsmouth",
+        "state": "Michigan",
+        "zip": "49649"
+    },
+    "contact": {
+        "phone": "001-205-350-6167x3895",
+        "servicePhone": "800946618"
+    },
+    "birthday": "2018-25-11",
+    "ip": "188.72.111.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Six place instead detail significant building. Rise cold grow nearly continue enough. Attack to yes per though industry shake.",
+        "bio": "However base idea performance over. Site must anyone suffer plan. Appear admit point role social all.\nLaugh live learn vote.\nCommon along very environmental military. Nothing any war remain."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
