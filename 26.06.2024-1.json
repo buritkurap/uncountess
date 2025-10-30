@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Ryan",
+    "age": 34,
+    "address": {
+        "street": "Thomas Coves",
+        "city": "Gregside",
+        "state": "Illinois",
+        "zip": "00782"
+    },
+    "contact": {
+        "phone": "3899720246",
+        "servicePhone": "800821578"
+    },
+    "birthday": "1991-28-09",
+    "ip": "4.93.239.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Example seek body evening laugh current human.\nAgreement form agree test camera trip play. Health administration charge her. None down religious bill brother.",
+        "bio": "What minute trial assume game public. Wait bar special begin deal response.\nRecently until interview Republican board small."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
