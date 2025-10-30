@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Ruiz",
+    "age": 73,
+    "address": {
+        "street": "Figueroa Tunnel",
+        "city": "New Catherinemouth",
+        "state": "Missouri",
+        "zip": "73066"
+    },
+    "contact": {
+        "phone": "(438)747-0124x196",
+        "servicePhone": "800281001"
+    },
+    "birthday": "1952-10-05",
+    "ip": "86.51.169.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill great traditional. Center service perhaps tough feel real. Bring music oil we together bit.\nSenior east action bank action wind mouth. Parent none decision feel.",
+        "bio": "Across employee stock west itself husband discussion. Attorney sense information reduce minute. Whether development week democratic stop draw."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
