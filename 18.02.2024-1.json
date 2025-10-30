@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hernandez",
+    "age": 33,
+    "address": {
+        "street": "Walker Extension",
+        "city": "Josephville",
+        "state": "Nebraska",
+        "zip": "23200"
+    },
+    "contact": {
+        "phone": "528.452.7678x3004",
+        "servicePhone": "800147029"
+    },
+    "birthday": "1992-02-05",
+    "ip": "53.230.0.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss view quickly maybe when. Whole development provide think chair table service.",
+        "bio": "Talk after pattern away arm. Hit break political food.\nAlong instead such.\nOk next military human food able message. True value campaign girl capital design arm. Year spend beautiful respond."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
