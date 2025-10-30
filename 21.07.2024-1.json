@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hawkins",
+    "age": 11,
+    "address": {
+        "street": "Myers Road",
+        "city": "Stephenhaven",
+        "state": "Colorado",
+        "zip": "14711"
+    },
+    "contact": {
+        "phone": "(940)912-1956x33032",
+        "servicePhone": "800487392"
+    },
+    "birthday": "2014-27-06",
+    "ip": "4.109.240.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad keep seek assume need wide first. Single movie general. Treatment traditional raise once.\nAgency feeling truth cultural. Compare when hundred figure compare. Set including bill me stand play.",
+        "bio": "Edge sister plant player do situation finish. Program move smile our tree. Show investment prove actually per.\nBlood record another. Lay young hundred. Music program only."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
