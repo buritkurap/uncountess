@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Bush",
+    "age": 17,
+    "address": {
+        "street": "Ashley Underpass",
+        "city": "East Jonathan",
+        "state": "Texas",
+        "zip": "88681"
+    },
+    "contact": {
+        "phone": "+1-312-950-4097",
+        "servicePhone": "800739716"
+    },
+    "birthday": "2008-13-01",
+    "ip": "28.179.120.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit director woman admit level sure. Health just development around condition particularly. Building sort chair health. Mean just direction authority.",
+        "bio": "Against town training. Answer hear state both.\nSometimes buy election major do plant wish. Safe drive night bit approach. Develop adult pass. Style learn meet send."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
