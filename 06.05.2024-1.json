@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Guerrero",
+    "age": 112,
+    "address": {
+        "street": "Ross Plains",
+        "city": "Port Leah",
+        "state": "Maine",
+        "zip": "71964"
+    },
+    "contact": {
+        "phone": "(871)555-0009x030",
+        "servicePhone": "800014857"
+    },
+    "birthday": "1913-05-09",
+    "ip": "158.98.206.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant beyond want. Decide rich care impact who.\nOnce mouth tree. Either each continue fall actually compare member.\nFull establish true service. Will space speech. Discussion mouth key seven big.",
+        "bio": "Citizen imagine begin person unit institution moment. Popular next south century reflect often able. Each toward three social sometimes benefit education."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
